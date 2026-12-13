@@ -1445,3 +1445,46 @@ footer {
     object-fit: cover;
     display: block;
 }
+
+/* MJ Fitness Club — anniversary campaign */
+.anniversary {padding:clamp(110px,13vw,145px) 0 3.5rem;background:radial-gradient(ellipse at 80% 0%,#310c0e 0%,#0a0a0a 58%);scroll-margin-top:88px}
+.anniversary-shell {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(22px,4vw,54px);background:linear-gradient(135deg,#19191b,#0f0f10 70%);border:1px solid #3b3031;border-radius:24px;overflow:hidden;box-shadow:0 22px 65px #0006}
+.anniversary-copy,.anniversary-visual,.anniversary-contact,.anniversary-video-card {min-width:0}
+.anniversary-eyebrow {font-size:.75rem;letter-spacing:.12em;font-weight:700;color:#e7b2b2;display:flex;align-items:center;gap:.6rem}
+.anniversary-eyebrow span {width:8px;height:8px;background:#f87171;border-radius:50%;flex:none}
+.anniversary-tag {display:inline-block;border:1px solid #934047;color:#ffb4b4;border-radius:6px;padding:5px 10px;font-size:.75rem;font-weight:700;letter-spacing:.08em;margin:1.25rem 0 .7rem}
+.anniversary h1 {font-size:clamp(2.5rem,6vw,5.1rem);font-weight:900;letter-spacing:-.055em;line-height:1.02;color:#fff;margin:0 0 1rem}
+.anniversary h1 span {color:#ff575f}
+.anniversary-intro,.anniversary-prize {color:#e5e5e5;font-size:clamp(.95rem,1.5vw,1.1rem);max-width:50ch}
+.anniversary-price {border-left:3px solid #ff575f;padding:.7rem 0 .7rem 1rem;margin:1.5rem 0;display:grid;gap:.1rem}
+.anniversary-price>span {font-weight:600;color:#e5e5e5}
+.anniversary-price strong {font-size:clamp(2.5rem,5vw,4rem);font-weight:800;line-height:1.08;color:white;font-variant-numeric:tabular-nums}
+.anniversary-price small {font-size:.82rem;color:#c9c9c9;line-height:1.5}
+.anniversary-actions {display:flex;flex-wrap:wrap;gap:.65rem;margin:1.5rem 0 .9rem}
+.anniversary-actions .btn {min-height:48px;padding:.8rem 1rem;flex:1 1 150px;max-width:240px;font-size:.9rem}
+.anniversary-wa {border:1px solid #43ca83;color:#c5f9db;background:#14241c}
+.anniversary-terms {font-size:.75rem;color:#bcbcbc;max-width:55ch}
+.anniversary-visual {display:grid;gap:1rem}
+.anniversary-poster img {display:block;width:100%;height:auto;border-radius:14px;border:1px solid #65343a}
+.anniversary-fallback {min-height:200px;display:grid;place-content:center;justify-items:center;gap:1rem;background:linear-gradient(145deg,#161616,#330e11);border:1px solid #462328;border-radius:14px;text-align:center;padding:1.25rem}
+.anniversary-fallback img {object-fit:contain;border-radius:12px}
+.anniversary-fallback span {font-size:.8rem;letter-spacing:.15em;font-weight:700;color:#e7b2b2}
+.anniversary-poster:not([hidden])+.anniversary-fallback {display:none}
+.anniversary-details {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:20px;align-items:stretch}
+.anniversary-video-card,.anniversary-contact {border:1px solid #343434;border-radius:18px;padding:clamp(18px,3vw,30px);background:#151515}
+.anniversary-video-card video {display:block;width:100%;max-width:350px;aspect-ratio:9/16;margin:1rem auto 0;object-fit:contain;background:#050505;border-radius:10px}
+.anniversary-contact {display:flex;flex-direction:column;justify-content:center;gap:.85rem}
+.anniversary-contact h2 {font-size:clamp(1.3rem,2.8vw,2rem);line-height:1.25}
+.anniversary-contact p {color:#d4d4d4;font-size:.95rem}
+.anniversary-numbers {display:flex;flex-wrap:wrap;gap:.6rem}
+.anniversary-numbers a {min-height:44px;display:inline-flex;align-items:center;gap:.55rem;color:white;border:1px solid #575757;border-radius:8px;padding:.5rem .8rem;text-decoration:none;font-weight:650}
+.anniversary-numbers a:hover,.anniversary-map:hover {color:#ff797f}
+.anniversary-address i {color:#ff797f;margin-right:.3rem}
+.anniversary-map {color:#ff9a9e;font-weight:600;text-underline-offset:4px;font-size:.9rem}
+.anniversary :focus-visible {outline:2px solid #fca5a5;outline-offset:4px}
+.anniversary [hidden] {display:none!important}
+.anniversary-pricing-note {margin:0 auto 2rem;padding:1rem 1.2rem;max-width:850px;background:#221517;border:1px solid #793438;border-radius:12px;color:#fff}
+.anniversary-pricing-note a {color:#ffb4b4;font-weight:700}
+@media(max-width:768px){.anniversary-shell {grid-template-columns:minmax(0,1fr);gap:24px;border-radius:18px}.anniversary {padding-top:105px}.anniversary-visual {max-width:440px;width:100%;margin:0 auto}.anniversary-actions .btn {max-width:none}.anniversary-contact {order:1}.anniversary-video-card {order:0}}
+@media(max-width:360px){.anniversary .container {padding:0 12px}.anniversary-shell {padding:18px}.anniversary-actions .btn {flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.anniversary *, .anniversary *::before {transition:none!important;animation:none!important}}

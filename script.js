@@ -30,7 +30,7 @@ async function submitMJFitnessForm(formData) {
         console.error('Form submission error:', error);
         return {
             status: 'error',
-            message: 'Please call us directly at 9731133425 or try WhatsApp.'
+            message: 'Please call us directly at 8861151786 or try WhatsApp.'
         };
     }
 }
@@ -89,7 +89,7 @@ function initializeForms() {
                     // Open WhatsApp after successful submission
                     setTimeout(() => {
                         const whatsappMessage = `Hello MJ Fitness Club! I just submitted the form.\n\nName: ${formData.name}\nPhone: ${formData.phone}\nService: ${formData.service}\n\nPlease contact me.`;
-                        const whatsappUrl = `https://wa.me/916366729324?text=${encodeURIComponent(whatsappMessage)}`;
+                        const whatsappUrl = `https://wa.me/918310551408?text=${encodeURIComponent(whatsappMessage)}`;
                         window.open(whatsappUrl, '_blank');
                     }, 1000);
                     
@@ -99,7 +99,7 @@ function initializeForms() {
                     // Fallback to WhatsApp if Google Sheets fails
                     setTimeout(() => {
                         const whatsappMessage = `Hello MJ Fitness Club! I tried to submit form but got error.\n\nName: ${formData.name}\nPhone: ${formData.phone}\n\nPlease contact me.`;
-                        const whatsappUrl = `https://wa.me/916366729324?text=${encodeURIComponent(whatsappMessage)}`;
+                        const whatsappUrl = `https://wa.me/918310551408?text=${encodeURIComponent(whatsappMessage)}`;
                         window.open(whatsappUrl, '_blank');
                     }, 1500);
                 }
@@ -291,7 +291,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             const message = `Hello MJ Fitness Club! I'm interested in joining your gym.\n\nPlan: ${planName}\nPrice: ${price}\n\nI have coupon code MJFITNESS5 for 5% discount. Please provide more details and booking process.`;
             
-            const whatsappUrl = `https://wa.me/916366729324?text=${encodeURIComponent(message)}`;
+            const whatsappUrl = `https://wa.me/918310551408?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank');
         });
     });
@@ -352,7 +352,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <p style="color: #e5e5e5; line-height: 1.6; font-size: 1rem;">${trainerBio}</p>
                 <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #333;">
                     <p style="color: #f59e0b; font-size: 0.9rem;">
-                        <i class="fas fa-phone"></i> Contact: 9731133425 for personal training inquiries
+                        <i class="fas fa-phone"></i> Contact: 8861151786 for personal training inquiries
                     </p>
                 </div>
             </div>
@@ -415,6 +415,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // WhatsApp direct message function
 function sendWhatsApp(message) {
-    const url = `https://wa.me/916366729324?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/918310551408?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
 }
