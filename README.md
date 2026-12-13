@@ -23,3 +23,6 @@ https://mjfitnessclub.vercel.app
 ## Author
 Naveen Chavan
 Freelance Web Developer
+
+## Deployment
+Vercel runs `npm run build` and serves `dist`. The build extracts the uploaded anniversary ZIP if individual JPG/MP4 files are absent, and creates square favicon PNGs from the existing `logo.jpeg` without replacing the brand. Optional `anniversary-offer-hq.webp` and `anniversary-date-hq.webp` files in the repository root are picked up automatically at build time.

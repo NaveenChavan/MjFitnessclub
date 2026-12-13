@@ -1488,3 +1488,8 @@ footer {
 @media(max-width:768px){.anniversary-shell {grid-template-columns:minmax(0,1fr);gap:24px;border-radius:18px}.anniversary {padding-top:105px}.anniversary-visual {max-width:440px;width:100%;margin:0 auto}.anniversary-actions .btn {max-width:none}.anniversary-contact {order:1}.anniversary-video-card {order:0}}
 @media(max-width:360px){.anniversary .container {padding:0 12px}.anniversary-shell {padding:18px}.anniversary-actions .btn {flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){.anniversary *, .anniversary *::before {transition:none!important;animation:none!important}}
+
+/* Campaign media accessibility and optional HQ artwork */
+.anniversary-date-art {display:block;width:100%;max-width:280px;height:auto;border-radius:12px;margin:1rem 0;}
+.anniversary-video-note {font-size:.8rem;color:#ccc;text-align:center;margin-top:.7rem;}
+.anniversary-video-note a {color:#ffb4b4;text-underline-offset:3px;}
